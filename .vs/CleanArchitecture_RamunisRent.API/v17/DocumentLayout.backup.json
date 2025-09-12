@@ -3,48 +3,36 @@
   "WorkspaceRootPath": "C:\\Users\\sevam\\source\\repos\\CleanArchitecture_RamunisRent.API\\",
   "Documents": [
     {
-      "AbsoluteMoniker": "D:0:0:{05754AB2-4DCB-4B19-BE07-F474E6337C34}|Domain\\Domain.csproj|c:\\users\\sevam\\source\\repos\\cleanarchitecture_ramunisrent.api\\domain\\dto\\regresult.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
-      "RelativeMoniker": "D:0:0:{05754AB2-4DCB-4B19-BE07-F474E6337C34}|Domain\\Domain.csproj|solutionrelative:domain\\dto\\regresult.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+      "AbsoluteMoniker": "D:0:0:{6471F75F-5A69-4157-AFD8-4D626251BA6D}|Infrastructure\\Infrastructure.csproj|c:\\users\\sevam\\source\\repos\\cleanarchitecture_ramunisrent.api\\infrastructure\\repositories\\contractsrepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{6471F75F-5A69-4157-AFD8-4D626251BA6D}|Infrastructure\\Infrastructure.csproj|solutionrelative:infrastructure\\repositories\\contractsrepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
     },
     {
-      "AbsoluteMoniker": "D:0:0:{05754AB2-4DCB-4B19-BE07-F474E6337C34}|Domain\\Domain.csproj|c:\\users\\sevam\\source\\repos\\cleanarchitecture_ramunisrent.api\\domain\\dto\\loginresult.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
-      "RelativeMoniker": "D:0:0:{05754AB2-4DCB-4B19-BE07-F474E6337C34}|Domain\\Domain.csproj|solutionrelative:domain\\dto\\loginresult.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+      "AbsoluteMoniker": "D:0:0:{05754AB2-4DCB-4B19-BE07-F474E6337C34}|Domain\\Domain.csproj|c:\\users\\sevam\\source\\repos\\cleanarchitecture_ramunisrent.api\\domain\\interfaces\\icontractsrepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{05754AB2-4DCB-4B19-BE07-F474E6337C34}|Domain\\Domain.csproj|solutionrelative:domain\\interfaces\\icontractsrepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
     },
     {
-      "AbsoluteMoniker": "D:0:0:{6471F75F-5A69-4157-AFD8-4D626251BA6D}|Infrastructure\\Infrastructure.csproj|c:\\users\\sevam\\source\\repos\\cleanarchitecture_ramunisrent.api\\infrastructure\\repositories\\userrepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
-      "RelativeMoniker": "D:0:0:{6471F75F-5A69-4157-AFD8-4D626251BA6D}|Infrastructure\\Infrastructure.csproj|solutionrelative:infrastructure\\repositories\\userrepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+      "AbsoluteMoniker": "D:0:0:{ED8DBB3C-6791-418E-BA23-934BA038A48D}|Application\\Application.csproj|c:\\users\\sevam\\source\\repos\\cleanarchitecture_ramunisrent.api\\application\\usecases\\contractservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{ED8DBB3C-6791-418E-BA23-934BA038A48D}|Application\\Application.csproj|solutionrelative:application\\usecases\\contractservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
     },
     {
-      "AbsoluteMoniker": "D:0:0:{05754AB2-4DCB-4B19-BE07-F474E6337C34}|Domain\\Domain.csproj|c:\\users\\sevam\\source\\repos\\cleanarchitecture_ramunisrent.api\\domain\\dto\\loginform.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
-      "RelativeMoniker": "D:0:0:{05754AB2-4DCB-4B19-BE07-F474E6337C34}|Domain\\Domain.csproj|solutionrelative:domain\\dto\\loginform.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+      "AbsoluteMoniker": "D:0:0:{ED8DBB3C-6791-418E-BA23-934BA038A48D}|Application\\Application.csproj|c:\\users\\sevam\\source\\repos\\cleanarchitecture_ramunisrent.api\\application\\usecases\\icontractservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{ED8DBB3C-6791-418E-BA23-934BA038A48D}|Application\\Application.csproj|solutionrelative:application\\usecases\\icontractservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
     },
     {
-      "AbsoluteMoniker": "D:0:0:{ED8DBB3C-6791-418E-BA23-934BA038A48D}|Application\\Application.csproj|c:\\users\\sevam\\source\\repos\\cleanarchitecture_ramunisrent.api\\application\\usecases\\iauthenticationservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
-      "RelativeMoniker": "D:0:0:{ED8DBB3C-6791-418E-BA23-934BA038A48D}|Application\\Application.csproj|solutionrelative:application\\usecases\\iauthenticationservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+      "AbsoluteMoniker": "D:0:0:{75002FCD-52A7-4B17-AD3B-5BF59A2E948B}|CleanArchitecture_RamunisRent.API\\CleanArchitecture_RamunisRent.API.csproj|c:\\users\\sevam\\source\\repos\\cleanarchitecture_ramunisrent.api\\cleanarchitecture_ramunisrent.api\\controllers\\contractscontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{75002FCD-52A7-4B17-AD3B-5BF59A2E948B}|CleanArchitecture_RamunisRent.API\\CleanArchitecture_RamunisRent.API.csproj|solutionrelative:cleanarchitecture_ramunisrent.api\\controllers\\contractscontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
     },
     {
-      "AbsoluteMoniker": "D:0:0:{ED8DBB3C-6791-418E-BA23-934BA038A48D}|Application\\Application.csproj|c:\\users\\sevam\\source\\repos\\cleanarchitecture_ramunisrent.api\\application\\usecases\\authenticationservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
-      "RelativeMoniker": "D:0:0:{ED8DBB3C-6791-418E-BA23-934BA038A48D}|Application\\Application.csproj|solutionrelative:application\\usecases\\authenticationservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+      "AbsoluteMoniker": "D:0:0:{05754AB2-4DCB-4B19-BE07-F474E6337C34}|Domain\\Domain.csproj|c:\\users\\sevam\\source\\repos\\cleanarchitecture_ramunisrent.api\\domain\\dto\\contractform.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{05754AB2-4DCB-4B19-BE07-F474E6337C34}|Domain\\Domain.csproj|solutionrelative:domain\\dto\\contractform.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
     },
     {
-      "AbsoluteMoniker": "D:0:0:{6471F75F-5A69-4157-AFD8-4D626251BA6D}|Infrastructure\\Infrastructure.csproj|c:\\users\\sevam\\source\\repos\\cleanarchitecture_ramunisrent.api\\infrastructure\\data\\applicationcontext.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
-      "RelativeMoniker": "D:0:0:{6471F75F-5A69-4157-AFD8-4D626251BA6D}|Infrastructure\\Infrastructure.csproj|solutionrelative:infrastructure\\data\\applicationcontext.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+      "AbsoluteMoniker": "D:0:0:{75002FCD-52A7-4B17-AD3B-5BF59A2E948B}|CleanArchitecture_RamunisRent.API\\CleanArchitecture_RamunisRent.API.csproj|c:\\users\\sevam\\source\\repos\\cleanarchitecture_ramunisrent.api\\cleanarchitecture_ramunisrent.api\\controllers\\datacontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{75002FCD-52A7-4B17-AD3B-5BF59A2E948B}|CleanArchitecture_RamunisRent.API\\CleanArchitecture_RamunisRent.API.csproj|solutionrelative:cleanarchitecture_ramunisrent.api\\controllers\\datacontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
     },
     {
-      "AbsoluteMoniker": "D:0:0:{6471F75F-5A69-4157-AFD8-4D626251BA6D}|Infrastructure\\Infrastructure.csproj|c:\\users\\sevam\\source\\repos\\cleanarchitecture_ramunisrent.api\\infrastructure\\data\\jwttokengenerator.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
-      "RelativeMoniker": "D:0:0:{6471F75F-5A69-4157-AFD8-4D626251BA6D}|Infrastructure\\Infrastructure.csproj|solutionrelative:infrastructure\\data\\jwttokengenerator.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
-    },
-    {
-      "AbsoluteMoniker": "D:0:0:{6471F75F-5A69-4157-AFD8-4D626251BA6D}|Infrastructure\\Infrastructure.csproj|c:\\users\\sevam\\source\\repos\\cleanarchitecture_ramunisrent.api\\infrastructure\\data\\authoptions.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
-      "RelativeMoniker": "D:0:0:{6471F75F-5A69-4157-AFD8-4D626251BA6D}|Infrastructure\\Infrastructure.csproj|solutionrelative:infrastructure\\data\\authoptions.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
-    },
-    {
-      "AbsoluteMoniker": "D:0:0:{75002FCD-52A7-4B17-AD3B-5BF59A2E948B}|CleanArchitecture_RamunisRent.API\\CleanArchitecture_RamunisRent.API.csproj|c:\\users\\sevam\\source\\repos\\cleanarchitecture_ramunisrent.api\\cleanarchitecture_ramunisrent.api\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
-      "RelativeMoniker": "D:0:0:{75002FCD-52A7-4B17-AD3B-5BF59A2E948B}|CleanArchitecture_RamunisRent.API\\CleanArchitecture_RamunisRent.API.csproj|solutionrelative:cleanarchitecture_ramunisrent.api\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
-    },
-    {
-      "AbsoluteMoniker": "D:0:0:{05754AB2-4DCB-4B19-BE07-F474E6337C34}|Domain\\Domain.csproj|c:\\users\\sevam\\source\\repos\\cleanarchitecture_ramunisrent.api\\domain\\interfaces\\ijwttokengenerator.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
-      "RelativeMoniker": "D:0:0:{05754AB2-4DCB-4B19-BE07-F474E6337C34}|Domain\\Domain.csproj|solutionrelative:domain\\interfaces\\ijwttokengenerator.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+      "AbsoluteMoniker": "D:0:0:{75002FCD-52A7-4B17-AD3B-5BF59A2E948B}|CleanArchitecture_RamunisRent.API\\CleanArchitecture_RamunisRent.API.csproj|c:\\users\\sevam\\source\\repos\\cleanarchitecture_ramunisrent.api\\cleanarchitecture_ramunisrent.api\\controllers\\regcontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{75002FCD-52A7-4B17-AD3B-5BF59A2E948B}|CleanArchitecture_RamunisRent.API\\CleanArchitecture_RamunisRent.API.csproj|solutionrelative:cleanarchitecture_ramunisrent.api\\controllers\\regcontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
     }
   ],
   "DocumentGroupContainers": [
@@ -54,149 +42,110 @@
       "DocumentGroups": [
         {
           "DockedWidth": 200,
-          "SelectedChildIndex": 1,
+          "SelectedChildIndex": 7,
           "Children": [
             {
               "$type": "Document",
-              "DocumentIndex": 1,
-              "Title": "LoginResult.cs",
-              "DocumentMoniker": "C:\\Users\\sevam\\source\\repos\\CleanArchitecture_RamunisRent.API\\Domain\\DTO\\LoginResult.cs",
-              "RelativeDocumentMoniker": "Domain\\DTO\\LoginResult.cs",
-              "ToolTip": "C:\\Users\\sevam\\source\\repos\\CleanArchitecture_RamunisRent.API\\Domain\\DTO\\LoginResult.cs",
-              "RelativeToolTip": "Domain\\DTO\\LoginResult.cs",
-              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAcAAAABAAAAAAAAAA==",
-              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2025-09-12T06:00:02.47Z",
-              "EditorCaption": ""
-            },
-            {
-              "$type": "Document",
-              "DocumentIndex": 0,
-              "Title": "RegResult.cs",
-              "DocumentMoniker": "C:\\Users\\sevam\\source\\repos\\CleanArchitecture_RamunisRent.API\\Domain\\DTO\\RegResult.cs",
-              "RelativeDocumentMoniker": "Domain\\DTO\\RegResult.cs",
-              "ToolTip": "C:\\Users\\sevam\\source\\repos\\CleanArchitecture_RamunisRent.API\\Domain\\DTO\\RegResult.cs",
-              "RelativeToolTip": "Domain\\DTO\\RegResult.cs",
-              "ViewState": "AgIAAAAAAAAAAAAAAAAAAA0AAAABAAAAAAAAAA==",
-              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2025-09-12T05:59:11.526Z",
-              "EditorCaption": ""
-            },
-            {
-              "$type": "Document",
-              "DocumentIndex": 3,
-              "Title": "LoginForm.cs",
-              "DocumentMoniker": "C:\\Users\\sevam\\source\\repos\\CleanArchitecture_RamunisRent.API\\Domain\\DTO\\LoginForm.cs",
-              "RelativeDocumentMoniker": "Domain\\DTO\\LoginForm.cs",
-              "ToolTip": "C:\\Users\\sevam\\source\\repos\\CleanArchitecture_RamunisRent.API\\Domain\\DTO\\LoginForm.cs",
-              "RelativeToolTip": "Domain\\DTO\\LoginForm.cs",
-              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAgAAAAEAAAAAAAAAA==",
-              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2025-09-12T05:57:37.023Z",
-              "EditorCaption": ""
-            },
-            {
-              "$type": "Document",
-              "DocumentIndex": 4,
-              "Title": "IAuthenticationService.cs",
-              "DocumentMoniker": "C:\\Users\\sevam\\source\\repos\\CleanArchitecture_RamunisRent.API\\Application\\UseCases\\IAuthenticationService.cs",
-              "RelativeDocumentMoniker": "Application\\UseCases\\IAuthenticationService.cs",
-              "ToolTip": "C:\\Users\\sevam\\source\\repos\\CleanArchitecture_RamunisRent.API\\Application\\UseCases\\IAuthenticationService.cs",
-              "RelativeToolTip": "Application\\UseCases\\IAuthenticationService.cs",
+              "DocumentIndex": 7,
+              "Title": "RegController.cs",
+              "DocumentMoniker": "C:\\Users\\sevam\\source\\repos\\CleanArchitecture_RamunisRent.API\\CleanArchitecture_RamunisRent.API\\Controllers\\RegController.cs",
+              "RelativeDocumentMoniker": "CleanArchitecture_RamunisRent.API\\Controllers\\RegController.cs",
+              "ToolTip": "C:\\Users\\sevam\\source\\repos\\CleanArchitecture_RamunisRent.API\\CleanArchitecture_RamunisRent.API\\Controllers\\RegController.cs",
+              "RelativeToolTip": "CleanArchitecture_RamunisRent.API\\Controllers\\RegController.cs",
               "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2025-09-12T05:56:24.966Z",
-              "EditorCaption": ""
-            },
-            {
-              "$type": "Document",
-              "DocumentIndex": 2,
-              "Title": "UserRepository.cs",
-              "DocumentMoniker": "C:\\Users\\sevam\\source\\repos\\CleanArchitecture_RamunisRent.API\\Infrastructure\\Repositories\\UserRepository.cs",
-              "RelativeDocumentMoniker": "Infrastructure\\Repositories\\UserRepository.cs",
-              "ToolTip": "C:\\Users\\sevam\\source\\repos\\CleanArchitecture_RamunisRent.API\\Infrastructure\\Repositories\\UserRepository.cs",
-              "RelativeToolTip": "Infrastructure\\Repositories\\UserRepository.cs",
-              "ViewState": "AgIAAAkAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
-              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2025-09-12T05:56:03.248Z",
+              "WhenOpened": "2025-09-12T12:18:42.821Z",
               "EditorCaption": ""
             },
             {
               "$type": "Document",
               "DocumentIndex": 6,
-              "Title": "ApplicationContext.cs",
-              "DocumentMoniker": "C:\\Users\\sevam\\source\\repos\\CleanArchitecture_RamunisRent.API\\Infrastructure\\Data\\ApplicationContext.cs",
-              "RelativeDocumentMoniker": "Infrastructure\\Data\\ApplicationContext.cs",
-              "ToolTip": "C:\\Users\\sevam\\source\\repos\\CleanArchitecture_RamunisRent.API\\Infrastructure\\Data\\ApplicationContext.cs",
-              "RelativeToolTip": "Infrastructure\\Data\\ApplicationContext.cs",
+              "Title": "DataController.cs",
+              "DocumentMoniker": "C:\\Users\\sevam\\source\\repos\\CleanArchitecture_RamunisRent.API\\CleanArchitecture_RamunisRent.API\\Controllers\\DataController.cs",
+              "RelativeDocumentMoniker": "CleanArchitecture_RamunisRent.API\\Controllers\\DataController.cs",
+              "ToolTip": "C:\\Users\\sevam\\source\\repos\\CleanArchitecture_RamunisRent.API\\CleanArchitecture_RamunisRent.API\\Controllers\\DataController.cs",
+              "RelativeToolTip": "CleanArchitecture_RamunisRent.API\\Controllers\\DataController.cs",
               "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2025-09-12T05:55:58.183Z",
-              "EditorCaption": ""
-            },
-            {
-              "$type": "Document",
-              "DocumentIndex": 8,
-              "Title": "AuthOptions.cs",
-              "DocumentMoniker": "C:\\Users\\sevam\\source\\repos\\CleanArchitecture_RamunisRent.API\\Infrastructure\\Data\\AuthOptions.cs",
-              "RelativeDocumentMoniker": "Infrastructure\\Data\\AuthOptions.cs",
-              "ToolTip": "C:\\Users\\sevam\\source\\repos\\CleanArchitecture_RamunisRent.API\\Infrastructure\\Data\\AuthOptions.cs",
-              "RelativeToolTip": "Infrastructure\\Data\\AuthOptions.cs",
-              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
-              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2025-09-12T05:55:44.991Z",
-              "EditorCaption": ""
-            },
-            {
-              "$type": "Document",
-              "DocumentIndex": 10,
-              "Title": "IJwtTokenGenerator.cs",
-              "DocumentMoniker": "C:\\Users\\sevam\\source\\repos\\CleanArchitecture_RamunisRent.API\\Domain\\Interfaces\\IJwtTokenGenerator.cs",
-              "RelativeDocumentMoniker": "Domain\\Interfaces\\IJwtTokenGenerator.cs",
-              "ToolTip": "C:\\Users\\sevam\\source\\repos\\CleanArchitecture_RamunisRent.API\\Domain\\Interfaces\\IJwtTokenGenerator.cs",
-              "RelativeToolTip": "Domain\\Interfaces\\IJwtTokenGenerator.cs",
-              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAsAAAAFAAAAAAAAAA==",
-              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2025-09-12T05:53:33.257Z",
-              "EditorCaption": ""
-            },
-            {
-              "$type": "Document",
-              "DocumentIndex": 7,
-              "Title": "JWTTokenGenerator.cs",
-              "DocumentMoniker": "C:\\Users\\sevam\\source\\repos\\CleanArchitecture_RamunisRent.API\\Infrastructure\\Data\\JWTTokenGenerator.cs",
-              "RelativeDocumentMoniker": "Infrastructure\\Data\\JWTTokenGenerator.cs",
-              "ToolTip": "C:\\Users\\sevam\\source\\repos\\CleanArchitecture_RamunisRent.API\\Infrastructure\\Data\\JWTTokenGenerator.cs",
-              "RelativeToolTip": "Infrastructure\\Data\\JWTTokenGenerator.cs",
-              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAwAAAA3AAAAAAAAAA==",
-              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2025-09-12T05:50:19.713Z",
+              "WhenOpened": "2025-09-12T12:18:41.507Z",
               "EditorCaption": ""
             },
             {
               "$type": "Document",
               "DocumentIndex": 5,
-              "Title": "AuthenticationService.cs",
-              "DocumentMoniker": "C:\\Users\\sevam\\source\\repos\\CleanArchitecture_RamunisRent.API\\Application\\UseCases\\AuthenticationService.cs",
-              "RelativeDocumentMoniker": "Application\\UseCases\\AuthenticationService.cs",
-              "ToolTip": "C:\\Users\\sevam\\source\\repos\\CleanArchitecture_RamunisRent.API\\Application\\UseCases\\AuthenticationService.cs",
-              "RelativeToolTip": "Application\\UseCases\\AuthenticationService.cs",
-              "ViewState": "AgIAABAAAAAAAAAAAAAAwCIAAAAbAAAAAAAAAA==",
+              "Title": "ContractForm.cs",
+              "DocumentMoniker": "C:\\Users\\sevam\\source\\repos\\CleanArchitecture_RamunisRent.API\\Domain\\DTO\\ContractForm.cs",
+              "RelativeDocumentMoniker": "Domain\\DTO\\ContractForm.cs",
+              "ToolTip": "C:\\Users\\sevam\\source\\repos\\CleanArchitecture_RamunisRent.API\\Domain\\DTO\\ContractForm.cs",
+              "RelativeToolTip": "Domain\\DTO\\ContractForm.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2025-09-12T05:39:25.065Z",
+              "WhenOpened": "2025-09-12T12:17:24.556Z",
               "EditorCaption": ""
             },
             {
               "$type": "Document",
-              "DocumentIndex": 9,
-              "Title": "Program.cs",
-              "DocumentMoniker": "C:\\Users\\sevam\\source\\repos\\CleanArchitecture_RamunisRent.API\\CleanArchitecture_RamunisRent.API\\Program.cs",
-              "RelativeDocumentMoniker": "CleanArchitecture_RamunisRent.API\\Program.cs",
-              "ToolTip": "C:\\Users\\sevam\\source\\repos\\CleanArchitecture_RamunisRent.API\\CleanArchitecture_RamunisRent.API\\Program.cs",
-              "RelativeToolTip": "CleanArchitecture_RamunisRent.API\\Program.cs",
-              "ViewState": "AgIAAAwAAAAAAAAAAAAAABAAAAAAAAAAAAAAAA==",
+              "DocumentIndex": 4,
+              "Title": "ContractsController.cs",
+              "DocumentMoniker": "C:\\Users\\sevam\\source\\repos\\CleanArchitecture_RamunisRent.API\\CleanArchitecture_RamunisRent.API\\Controllers\\ContractsController.cs",
+              "RelativeDocumentMoniker": "CleanArchitecture_RamunisRent.API\\Controllers\\ContractsController.cs",
+              "ToolTip": "C:\\Users\\sevam\\source\\repos\\CleanArchitecture_RamunisRent.API\\CleanArchitecture_RamunisRent.API\\Controllers\\ContractsController.cs",
+              "RelativeToolTip": "CleanArchitecture_RamunisRent.API\\Controllers\\ContractsController.cs",
+              "ViewState": "AgIAAB4AAAAAAAAAAAAowFQAAAAJAAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2025-09-12T05:48:33.358Z",
+              "WhenOpened": "2025-09-12T12:15:25.239Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 3,
+              "Title": "IContractService.cs",
+              "DocumentMoniker": "C:\\Users\\sevam\\source\\repos\\CleanArchitecture_RamunisRent.API\\Application\\UseCases\\IContractService.cs",
+              "RelativeDocumentMoniker": "Application\\UseCases\\IContractService.cs",
+              "ToolTip": "C:\\Users\\sevam\\source\\repos\\CleanArchitecture_RamunisRent.API\\Application\\UseCases\\IContractService.cs",
+              "RelativeToolTip": "Application\\UseCases\\IContractService.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABMAAABJAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-09-12T12:12:06.371Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "ContractService.cs",
+              "DocumentMoniker": "C:\\Users\\sevam\\source\\repos\\CleanArchitecture_RamunisRent.API\\Application\\UseCases\\ContractService.cs",
+              "RelativeDocumentMoniker": "Application\\UseCases\\ContractService.cs",
+              "ToolTip": "C:\\Users\\sevam\\source\\repos\\CleanArchitecture_RamunisRent.API\\Application\\UseCases\\ContractService.cs",
+              "RelativeToolTip": "Application\\UseCases\\ContractService.cs",
+              "ViewState": "AgIAAA4AAAAAAAAAAAAQwCkAAABQAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-09-12T12:11:40.602Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "IContractsRepository.cs",
+              "DocumentMoniker": "C:\\Users\\sevam\\source\\repos\\CleanArchitecture_RamunisRent.API\\Domain\\Interfaces\\IContractsRepository.cs",
+              "RelativeDocumentMoniker": "Domain\\Interfaces\\IContractsRepository.cs",
+              "ToolTip": "C:\\Users\\sevam\\source\\repos\\CleanArchitecture_RamunisRent.API\\Domain\\Interfaces\\IContractsRepository.cs",
+              "RelativeToolTip": "Domain\\Interfaces\\IContractsRepository.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABUAAAA4AAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-09-12T12:09:57.284Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "ContractsRepository.cs",
+              "DocumentMoniker": "C:\\Users\\sevam\\source\\repos\\CleanArchitecture_RamunisRent.API\\Infrastructure\\Repositories\\ContractsRepository.cs",
+              "RelativeDocumentMoniker": "Infrastructure\\Repositories\\ContractsRepository.cs",
+              "ToolTip": "C:\\Users\\sevam\\source\\repos\\CleanArchitecture_RamunisRent.API\\Infrastructure\\Repositories\\ContractsRepository.cs",
+              "RelativeToolTip": "Infrastructure\\Repositories\\ContractsRepository.cs",
+              "ViewState": "AgIAACgAAAAAAAAAAAAswEcAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-09-12T12:09:48.747Z",
               "EditorCaption": ""
             }
           ]

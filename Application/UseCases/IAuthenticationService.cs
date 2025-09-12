@@ -9,8 +9,10 @@ namespace Application.UseCases
 {
     public interface IAuthenticationService
     {
-        RegResult Register(string username, string password);
+        RegResult Register(string username, string password, string name, string surname, string city, string email, string phone, string dat);
 
         LoginResult Login(string username, string password);
+
+        UserdataResult GetData(string username);
     }
 }

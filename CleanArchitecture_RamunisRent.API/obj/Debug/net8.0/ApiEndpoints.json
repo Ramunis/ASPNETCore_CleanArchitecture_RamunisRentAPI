@@ -1,5 +1,89 @@
 [
   {
+    "ContainingType": "CleanArchitecture_RamunisRent.API.Controllers.ContractsController",
+    "Method": "Create",
+    "RelativePath": "api/Contracts",
+    "HttpMethod": "POST",
+    "IsController": true,
+    "Order": 0,
+    "Parameters": [
+      {
+        "Name": "contract",
+        "Type": "Domain.DTO.ContractForm",
+        "IsRequired": true
+      }
+    ],
+    "ReturnTypes": []
+  },
+  {
+    "ContainingType": "CleanArchitecture_RamunisRent.API.Controllers.ContractsController",
+    "Method": "GetAll",
+    "RelativePath": "api/Contracts",
+    "HttpMethod": "GET",
+    "IsController": true,
+    "Order": 0,
+    "Parameters": [],
+    "ReturnTypes": []
+  },
+  {
+    "ContainingType": "CleanArchitecture_RamunisRent.API.Controllers.ContractsController",
+    "Method": "Update",
+    "RelativePath": "api/Contracts",
+    "HttpMethod": "PUT",
+    "IsController": true,
+    "Order": 0,
+    "Parameters": [
+      {
+        "Name": "contract",
+        "Type": "Domain.DTO.ContractForm",
+        "IsRequired": true
+      }
+    ],
+    "ReturnTypes": []
+  },
+  {
+    "ContainingType": "CleanArchitecture_RamunisRent.API.Controllers.ContractsController",
+    "Method": "GetById",
+    "RelativePath": "api/Contracts/{id}",
+    "HttpMethod": "GET",
+    "IsController": true,
+    "Order": 0,
+    "Parameters": [
+      {
+        "Name": "id",
+        "Type": "System.Int32",
+        "IsRequired": true
+      }
+    ],
+    "ReturnTypes": []
+  },
+  {
+    "ContainingType": "CleanArchitecture_RamunisRent.API.Controllers.ContractsController",
+    "Method": "Delete",
+    "RelativePath": "api/Contracts/{id}",
+    "HttpMethod": "DELETE",
+    "IsController": true,
+    "Order": 0,
+    "Parameters": [
+      {
+        "Name": "id",
+        "Type": "System.Int32",
+        "IsRequired": true
+      }
+    ],
+    "ReturnTypes": []
+  },
+  {
+    "ContainingType": "CleanArchitecture_RamunisRent.API.Controllers.DataController",
+    "Method": "Create",
+    "RelativePath": "api/Data",
+    "HttpMethod": "POST",
+    "IsController": true,
+    "Order": 0,
+    "Parameters": [],
+    "ReturnTypes": []
+  },
+  {
     "ContainingType": "CleanArchitecture_RamunisRent.API.Controllers.LoginController",
     "Method": "Create",
     "RelativePath": "api/Login",
@@ -9,7 +93,7 @@
     "Parameters": [
       {
         "Name": "user",
-        "Type": "Domain.Entities.User",
+        "Type": "Infrastructure.DTO.LoginForm",
         "IsRequired": true
       }
     ],
@@ -2066,7 +2150,7 @@
     "Parameters": [
       {
         "Name": "user",
-        "Type": "Domain.Entities.User",
+        "Type": "Infrastructure.DTO.RegisterForm",
         "IsRequired": true
       }
     ],

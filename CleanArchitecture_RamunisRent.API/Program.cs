@@ -1,3 +1,4 @@
+using Application.UseCases;
 using Domain.Interfaces;
 using Infrastructure.Data;
 using Infrastructure.Repositories;
@@ -17,7 +18,13 @@ builder.Services.AddDbContext<ApplicationContext>(options => options.UseSqlite(c
 builder.Services.AddSingleton<IJwtTokenGenerator, JwtTokenGenerator>();
 
 builder.Services.AddTransient<IUserRepository, UserRepository>();
+builder.Services.AddTransient<IUserProfileRepository, UserProfileRepository>();
+builder.Services.AddTransient<IContractsRepository, ContractsRepository>();
+
+builder.Services.AddScoped<Application.UseCases.IContractService, Application.UseCases.ContractService>();
 builder.Services.AddScoped<Application.UseCases.IAuthenticationService, Application.UseCases.AuthenticationService>();
+builder.Services.AddTransient<ITimeService, LongTimeService>();
+
 
 
 

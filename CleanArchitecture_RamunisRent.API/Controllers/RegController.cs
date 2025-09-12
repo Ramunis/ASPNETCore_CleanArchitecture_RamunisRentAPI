@@ -1,5 +1,6 @@
 using Application.UseCases;
 using Domain.Entities;
+using Infrastructure.DTO;
 using Microsoft.AspNetCore.Mvc;
 
 namespace CleanArchitecture_RamunisRent.API.Controllers
@@ -17,9 +18,9 @@ namespace CleanArchitecture_RamunisRent.API.Controllers
         }
 
         [HttpPost]
-        public async Task<IActionResult> Create(User user)
+        public async Task<IActionResult> Create(RegisterForm user)
         {
-            var createdUser = _authService.Register(user.Username, user.Password);
+            var createdUser = _authService.Register(user.Username, user.Password, user.Name, user.Surname, user.City, user.Email, user.Phone, user.Dat);
 
             var response = new
             {

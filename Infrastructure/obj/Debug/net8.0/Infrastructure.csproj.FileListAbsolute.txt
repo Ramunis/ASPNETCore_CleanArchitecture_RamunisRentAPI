@@ -1,0 +1,17 @@
+C:\Users\sevam\source\repos\CleanArchitecture_RamunisRent.API\Infrastructure\bin\Debug\net8.0\Infrastructure.deps.json
+C:\Users\sevam\source\repos\CleanArchitecture_RamunisRent.API\Infrastructure\bin\Debug\net8.0\Infrastructure.runtimeconfig.json
+C:\Users\sevam\source\repos\CleanArchitecture_RamunisRent.API\Infrastructure\bin\Debug\net8.0\Infrastructure.dll
+C:\Users\sevam\source\repos\CleanArchitecture_RamunisRent.API\Infrastructure\bin\Debug\net8.0\Infrastructure.pdb
+C:\Users\sevam\source\repos\CleanArchitecture_RamunisRent.API\Infrastructure\bin\Debug\net8.0\Domain.dll
+C:\Users\sevam\source\repos\CleanArchitecture_RamunisRent.API\Infrastructure\bin\Debug\net8.0\Domain.pdb
+C:\Users\sevam\source\repos\CleanArchitecture_RamunisRent.API\Infrastructure\obj\Debug\net8.0\Infrastructure.csproj.AssemblyReference.cache
+C:\Users\sevam\source\repos\CleanArchitecture_RamunisRent.API\Infrastructure\obj\Debug\net8.0\Infrastructure.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\sevam\source\repos\CleanArchitecture_RamunisRent.API\Infrastructure\obj\Debug\net8.0\Infrastructure.AssemblyInfoInputs.cache
+C:\Users\sevam\source\repos\CleanArchitecture_RamunisRent.API\Infrastructure\obj\Debug\net8.0\Infrastructure.AssemblyInfo.cs
+C:\Users\sevam\source\repos\CleanArchitecture_RamunisRent.API\Infrastructure\obj\Debug\net8.0\Infrastructure.csproj.CoreCompileInputs.cache
+C:\Users\sevam\source\repos\CleanArchitecture_RamunisRent.API\Infrastructure\obj\Debug\net8.0\Infrastr.15EFFBFE.Up2Date
+C:\Users\sevam\source\repos\CleanArchitecture_RamunisRent.API\Infrastructure\obj\Debug\net8.0\Infrastructure.dll
+C:\Users\sevam\source\repos\CleanArchitecture_RamunisRent.API\Infrastructure\obj\Debug\net8.0\refint\Infrastructure.dll
+C:\Users\sevam\source\repos\CleanArchitecture_RamunisRent.API\Infrastructure\obj\Debug\net8.0\Infrastructure.pdb
+C:\Users\sevam\source\repos\CleanArchitecture_RamunisRent.API\Infrastructure\obj\Debug\net8.0\Infrastructure.genruntimeconfig.cache
+C:\Users\sevam\source\repos\CleanArchitecture_RamunisRent.API\Infrastructure\obj\Debug\net8.0\ref\Infrastructure.dll

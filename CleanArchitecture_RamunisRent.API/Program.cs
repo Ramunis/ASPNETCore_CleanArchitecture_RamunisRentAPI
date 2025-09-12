@@ -14,7 +14,7 @@ string connection = builder.Configuration.GetConnectionString("DefaultConnection
 
 builder.Services.AddDbContext<ApplicationContext>(options => options.UseSqlite(connection));
 
-//builder.Services.AddSingleton<IJwtTokenGenerator, JwtTokenGenerator>();
+builder.Services.AddSingleton<IJwtTokenGenerator, JwtTokenGenerator>();
 
 builder.Services.AddTransient<IUserRepository, UserRepository>();
 builder.Services.AddScoped<Application.UseCases.IAuthenticationService, Application.UseCases.AuthenticationService>();

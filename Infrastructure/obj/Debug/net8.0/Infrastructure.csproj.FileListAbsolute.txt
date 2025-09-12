@@ -15,3 +15,4 @@ C:\Users\sevam\source\repos\CleanArchitecture_RamunisRent.API\Infrastructure\obj
 C:\Users\sevam\source\repos\CleanArchitecture_RamunisRent.API\Infrastructure\obj\Debug\net8.0\Infrastructure.pdb
 C:\Users\sevam\source\repos\CleanArchitecture_RamunisRent.API\Infrastructure\obj\Debug\net8.0\Infrastructure.genruntimeconfig.cache
 C:\Users\sevam\source\repos\CleanArchitecture_RamunisRent.API\Infrastructure\obj\Debug\net8.0\ref\Infrastructure.dll
+C:\Users\sevam\source\repos\CleanArchitecture_RamunisRent.API\Infrastructure\obj\Debug\net8.0\Infrastructure.sourcelink.json

@@ -15,13 +15,14 @@ namespace Application.UseCases
 {
     public class AuthenticationService : IAuthenticationService
     {
+        private readonly IJwtTokenGenerator _jwtTokenGenerator;
         private readonly IUserRepository _userRepository;
 
 
-        public AuthenticationService(IUserRepository userRepository)
+        public AuthenticationService(IUserRepository userRepository, IJwtTokenGenerator jwtTokenGenerator)
         {
+            _jwtTokenGenerator = jwtTokenGenerator;
             _userRepository = userRepository;
-
         }
 
         public LoginResult Login(string username, string password)
@@ -34,19 +35,11 @@ namespace Application.UseCases
                 return new LoginResult("Wrong login or password", "");
             }
 
-            var claims = new List<Claim> { new Claim(ClaimTypes.Name, username) };
-
-
             // создаем JWT-токен
-            var jwt = new JwtSecurityToken(
-                    issuer: AuthOptions.ISSUER,
-                    audience: AuthOptions.AUDIENCE,
-                    claims: claims,
-                    expires: DateTime.UtcNow.Add(TimeSpan.FromMinutes(2)),
-                    signingCredentials: new SigningCredentials(new SymmetricSecurityKey(Encoding.UTF8.GetBytes("mysupersecret_secretsecretsecretkey!123")), SecurityAlgorithms.HmacSha256));
-            var encodedJwt = new JwtSecurityTokenHandler().WriteToken(jwt);
+            
+            var token = _jwtTokenGenerator.GenerateToken(username);
 
-            return new LoginResult(username, encodedJwt);
+            return new LoginResult(username, token);
         }
 
 
@@ -65,12 +58,6 @@ namespace Application.UseCases
             //db.Users.AddRange(user1);
 
             _userRepository.Add(user1);
-
-            var response = new
-            {
-                status = "Success",
-                username = username
-            };
 
             return new RegResult(username, "Success");
         }

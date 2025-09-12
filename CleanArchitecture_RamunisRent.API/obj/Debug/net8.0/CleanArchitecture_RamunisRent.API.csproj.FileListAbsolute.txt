@@ -149,3 +149,4 @@ C:\Users\sevam\source\repos\CleanArchitecture_RamunisRent.API\CleanArchitecture_
 C:\Users\sevam\source\repos\CleanArchitecture_RamunisRent.API\CleanArchitecture_RamunisRent.API\obj\Debug\net8.0\CleanArchitecture_RamunisRent.API.pdb
 C:\Users\sevam\source\repos\CleanArchitecture_RamunisRent.API\CleanArchitecture_RamunisRent.API\obj\Debug\net8.0\CleanArchitecture_RamunisRent.API.genruntimeconfig.cache
 C:\Users\sevam\source\repos\CleanArchitecture_RamunisRent.API\CleanArchitecture_RamunisRent.API\obj\Debug\net8.0\ref\CleanArchitecture_RamunisRent.API.dll
+C:\Users\sevam\source\repos\CleanArchitecture_RamunisRent.API\CleanArchitecture_RamunisRent.API\obj\Debug\net8.0\CleanArchitecture_RamunisRent.API.sourcelink.json
